@@ -1,1 +1,1 @@
-demo: https://viktorlyt.github.io/my-portfolio/
+This portfolio has moved to https://viktorlyt.github.io/
